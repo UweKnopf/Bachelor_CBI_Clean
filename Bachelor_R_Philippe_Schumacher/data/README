@@ -1,0 +1,4 @@
+I got all data as-is, with any modifications done exclusively within the R scripts.
+
+The only exception is Exchange_Rate_Regime_Classification_Edit, 
+which I had to manually edit in Excel to add country identifiers for merging.
